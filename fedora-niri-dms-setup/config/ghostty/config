@@ -1,5 +1,5 @@
 # Альтернативный конфиг Ghostty (эквивалент настроек Alacritty из этого набора).
-# DMS генерирует тему в ~/.config/ghostty/themes/dankcolors при смене темы.
+# Альтернативный шрифт: замените font-family на IBM Plex Mono при желании.
 
 font-family = JetBrainsMono Nerd Font Mono
 font-style = Regular

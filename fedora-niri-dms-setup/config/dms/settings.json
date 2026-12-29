@@ -116,7 +116,7 @@
     },
     {
       "id": "dot1798118301816",
-      "name": "Точка",
+      "name": "\u0422\u043e\u0447\u043a\u0430",
       "enabled": false,
       "position": 0,
       "screenPreferences": [
@@ -300,7 +300,7 @@
       ]
     }
   ],
-  "currentThemeName": "blue",
+  "currentThemeName": "custom",
   "interfaceStyle": "expressive",
   "clipboardClickToPaste": true,
   "builtInPluginSettings": {
@@ -318,7 +318,7 @@
     }
   },
   "matugenTemplateKitty": true,
-  "currentThemeCategory": "generic",
+  "currentThemeCategory": "registry",
   "blurWallpaperOnOverview": false,
   "matugenSpec": "2025",
   "osdKeyboardLayoutEnabled": true,
@@ -326,6 +326,14 @@
   "monoFontFamily": "JetBrains Mono",
   "displayFontFamily": "JetBrains Mono",
   "fontWeight": 400,
-  "fontScale": 1.0,
-  "lockScreenFontFamily": ""
+  "fontScale": 1,
+  "lockScreenFontFamily": "",
+  "avatarRing": "outline",
+  "customThemeFile": "/home/efim/.config/dms/themes/gruvboxMulti/theme.json",
+  "registryThemeVariants": {
+    "gruvboxMulti": {
+      "flavor": "classic-medium-dark",
+      "accent": "yellow"
+    }
+  }
 }
